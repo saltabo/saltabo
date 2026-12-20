@@ -6,6 +6,65 @@
     <description>Latest releases for Saltabo</description>
     <language>en</language>
     <item>
+      <title>1.4.2</title>
+      <pubDate>Sun, 20 Dec 2026 09:34:44 +0000</pubDate>
+      <sparkle:version>143</sparkle:version>
+      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown" xml:lang="en">### Improved
+- **Settings are grouped by tool.** The sidebar now has a Switcher group (Appearance, Controls, Excluded apps) and a Tools group (Dock previews, Screenshots).
+- **A Screenshots tab in Settings**, where you change or turn off the screenshot shortcut. It used to be in Controls.
+- **Permissions explain what they're for.** Screen Recording is used for window thumbnails and screenshots.
+</description>
+      <description xml:lang="de" sparkle:format="markdown">### Verbessert
+- **Einstellungen sind nach Werkzeug gruppiert.** Die Seitenleiste hat jetzt eine Gruppe Umschalter (Darstellung, Steuerung, Ausgeschlossene Apps) und eine Gruppe Werkzeuge (Dock-Vorschauen, Bildschirmfotos).
+- **Ein Tab Bildschirmfotos in den Einstellungen**, in dem du den Kurzbefehl für Bildschirmfotos änderst oder ausschaltest. Bisher lag er unter Steuerung.
+- **Berechtigungen erklären, wofür sie dienen.** Die Bildschirmaufnahme wird für Fenstervorschauen und Bildschirmfotos verwendet.
+</description>
+      <description xml:lang="es" sparkle:format="markdown">### Mejoras
+- **Los ajustes se agrupan por herramienta.** La barra lateral ahora tiene un grupo Selector (Apariencia, Controles, Apps excluidas) y un grupo Herramientas (Vistas previas del Dock, Capturas de pantalla).
+- **Una pestaña Capturas de pantalla en Ajustes**, donde cambias o desactivas el atajo de captura. Antes estaba en Controles.
+- **Los permisos explican para qué sirven.** La grabación de pantalla se usa para las miniaturas de ventanas y las capturas de pantalla.
+</description>
+      <description xml:lang="fr" sparkle:format="markdown">### Améliorations
+- **Les réglages sont regroupés par outil.** La barre latérale comporte désormais un groupe Sélecteur (Apparence, Contrôles, Applications exclues) et un groupe Outils (Aperçus du Dock, Captures d’écran).
+- **Un onglet Captures d’écran dans les Réglages**, pour modifier ou désactiver le raccourci de capture. Il se trouvait auparavant dans Contrôles.
+- **Les autorisations indiquent à quoi elles servent.** L’enregistrement de l’écran sert aux aperçus des fenêtres et aux captures d’écran.
+</description>
+      <description xml:lang="it" sparkle:format="markdown">### Miglioramenti
+- **Le impostazioni sono raggruppate per strumento.** La barra laterale ora ha un gruppo Selettore (Aspetto, Controlli, App escluse) e un gruppo Strumenti (Anteprime del Dock, Istantanee).
+- **Una scheda Istantanee nelle Impostazioni**, dove modifichi o disattivi la scorciatoia per le istantanee. Prima si trovava in Controlli.
+- **I permessi spiegano a cosa servono.** La registrazione schermo serve per le miniature delle finestre e le istantanee.
+</description>
+      <description xml:lang="ja" sparkle:format="markdown">### 改善点
+- **設定がツールごとにまとまりました。** サイドバーにスイッチャー（外観、操作、除外アプリ）とツール（Dock プレビュー、スクリーンショット）のグループができました。
+- **設定にスクリーンショットタブを追加。** スクリーンショットのショートカットの変更やオフはここで行います。以前は「操作」にありました。
+- **アクセス許可の用途を表示。** 画面収録はウインドウのサムネイルとスクリーンショットに使います。
+</description>
+      <description xml:lang="ko" sparkle:format="markdown">### 개선 사항
+- **설정이 도구별로 묶였습니다.** 사이드바에 전환기 그룹(모양, 제어, 제외된 앱)과 도구 그룹(Dock 미리보기, 스크린샷)이 생겼습니다.
+- **설정에 스크린샷 탭 추가.** 여기에서 스크린샷 단축키를 바꾸거나 끌 수 있습니다. 이전에는 제어에 있었습니다.
+- **권한마다 용도를 알려 줍니다.** 화면 기록은 창 썸네일과 스크린샷에 사용됩니다.
+</description>
+      <description xml:lang="pt" sparkle:format="markdown">### Melhorias
+- **As configurações estão agrupadas por ferramenta.** A barra lateral agora tem um grupo Alternador (Aparência, Controles, Apps excluídos) e um grupo Ferramentas (Pré-visualizações do Dock, Capturas de tela).
+- **Uma aba Capturas de tela nas Configurações**, onde você altera ou desativa o atalho de captura. Antes ficava em Controles.
+- **As permissões explicam para que servem.** A gravação de tela é usada para miniaturas de janelas e capturas de tela.
+</description>
+      <description xml:lang="vi" sparkle:format="markdown">### Cải thiện
+- **Cài đặt được nhóm theo công cụ.** Thanh bên giờ có nhóm Switcher (Giao diện, Điều khiển, Loại trừ ứng dụng) và nhóm Công cụ (Xem trước trên Dock, Chụp màn hình).
+- **Tab Chụp màn hình trong Cài đặt**, nơi bạn đổi hoặc tắt phím tắt chụp màn hình. Trước đây mục này nằm trong Điều khiển.
+- **Quyền truy cập có giải thích công dụng.** Ghi màn hình được dùng cho thumbnail cửa sổ và chụp màn hình.
+</description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown">### 改进
+- **设置按工具分组。** 侧边栏现在有“切换器”组（外观、控制、排除的应用）和“工具”组（程序坞预览、截图）。
+- **设置中新增“截图”标签页**，可在此更改或关闭截图快捷键。此前它位于“控制”中。
+- **权限会说明用途。** 录屏用于窗口缩略图和截图。
+</description>
+      <enclosure url="https://github.com/saltabo/saltabo.github.io/releases/download/v1.4.2/Saltabo.zip" length="5167812" type="application/octet-stream" sparkle:edSignature="fbKqA3rcfiBGiqdsLISjHKlUYq83R4xXhprgkTuz3310HQ/HezWqkFwhgneRrbgnBaYbKOT3FvO2m3baBXoNBA==" />
+      <sparkle:criticalUpdate sparkle:version="135" />
+    </item>
+    <item>
       <title>1.4.1</title>
       <pubDate>Sun, 20 Dec 2026 08:15:06 +0000</pubDate>
       <sparkle:version>142</sparkle:version>

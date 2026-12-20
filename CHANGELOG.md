@@ -3,6 +3,13 @@
 All notable changes to [Saltabo](https://saltabo.app), newest first.
 Downloads: https://github.com/saltabo/saltabo/releases
 
+## [1.4.2] - 2026-12-20
+
+### Improved
+- **Settings are grouped by tool.** The sidebar now has a Switcher group (Appearance, Controls, Excluded apps) and a Tools group (Dock previews, Screenshots).
+- **A Screenshots tab in Settings**, where you change or turn off the screenshot shortcut. It used to be in Controls.
+- **Permissions explain what they're for.** Screen Recording is used for window thumbnails and screenshots.
+
 ## [1.4.1] - 2026-12-20
 
 ### New
