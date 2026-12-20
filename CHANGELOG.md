@@ -3,6 +3,12 @@
 All notable changes to [Saltabo](https://saltabo.app), newest first.
 Downloads: https://github.com/saltabo/saltabo/releases
 
+## [1.4.1] - 2026-12-20
+
+### New
+- **Screenshots.** Press ⌘⇧2 (or choose Take Screenshot in the menu bar), drag to select an area, then move or resize it. Draw with a pen, line, arrow, rectangle, ellipse, marker or text in eight colors, then copy (⌘C) or save (⌘S). Change the shortcut in Settings → Controls.
+- **Share a link (Pro).** Press ⌘D to upload the screenshot and copy its link. Uploaded screenshots are listed in the menu bar, where you can open, copy or delete them.
+
 ## [1.4.0] - 2026-11-16
 
 ### Improved

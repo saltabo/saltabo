@@ -6,6 +6,55 @@
     <description>Latest releases for Saltabo</description>
     <language>en</language>
     <item>
+      <title>1.4.1</title>
+      <pubDate>Sun, 20 Dec 2026 08:15:06 +0000</pubDate>
+      <sparkle:version>142</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown" xml:lang="en">### New
+- **Screenshots.** Press ⌘⇧2 (or choose Take Screenshot in the menu bar), drag to select an area, then move or resize it. Draw with a pen, line, arrow, rectangle, ellipse, marker or text in eight colors, then copy (⌘C) or save (⌘S). Change the shortcut in Settings → Controls.
+- **Share a link (Pro).** Press ⌘D to upload the screenshot and copy its link. Uploaded screenshots are listed in the menu bar, where you can open, copy or delete them.
+</description>
+      <description xml:lang="de" sparkle:format="markdown">### Neu
+- **Bildschirmfotos.** Drücke ⌘⇧2 (oder wähle „Bildschirmfoto aufnehmen“ in der Menüleiste), ziehe, um einen Bereich auszuwählen, und verschiebe oder ändere ihn anschließend. Zeichne mit Stift, Linie, Pfeil, Rechteck, Ellipse, Textmarker oder Text in acht Farben und kopiere (⌘C) oder sichere (⌘S) das Ergebnis. Den Kurzbefehl änderst du unter Einstellungen → Steuerung.
+- **Link teilen (Pro).** Drücke ⌘D, um das Bildschirmfoto hochzuladen und seinen Link zu kopieren. Hochgeladene Bildschirmfotos findest du in der Menüleiste, wo du sie öffnen, ihren Link kopieren oder sie löschen kannst.
+</description>
+      <description xml:lang="es" sparkle:format="markdown">### Novedades
+- **Capturas de pantalla.** Pulsa ⌘⇧2 (o elige Hacer captura de pantalla en la barra de menús), arrastra para seleccionar un área y luego muévela o cambia su tamaño. Dibuja con lápiz, línea, flecha, rectángulo, elipse, resaltador o texto en ocho colores, y copia (⌘C) o guarda (⌘S) el resultado. Cambia el atajo en Ajustes → Controles.
+- **Compartir un enlace (Pro).** Pulsa ⌘D para subir la captura y copiar su enlace. Las capturas subidas aparecen en la barra de menús, donde puedes abrirlas, copiar su enlace o eliminarlas.
+</description>
+      <description xml:lang="fr" sparkle:format="markdown">### Nouveautés
+- **Captures d’écran.** Appuyez sur ⌘⇧2 (ou choisissez Prendre une capture d’écran dans la barre des menus), faites glisser pour sélectionner une zone, puis déplacez-la ou redimensionnez-la. Dessinez au stylo, avec une ligne, une flèche, un rectangle, une ellipse, un surligneur ou du texte en huit couleurs, puis copiez (⌘C) ou enregistrez (⌘S). Modifiez le raccourci dans Réglages → Contrôles.
+- **Partager un lien (Pro).** Appuyez sur ⌘D pour envoyer la capture et copier son lien. Les captures envoyées sont listées dans la barre des menus, où vous pouvez les ouvrir, copier leur lien ou les supprimer.
+</description>
+      <description xml:lang="it" sparkle:format="markdown">### Novità
+- **Istantanee dello schermo.** Premi ⌘⇧2 (o scegli Scatta istantanea nella barra dei menu), trascina per selezionare un’area, poi spostala o ridimensionala. Disegna con penna, linea, freccia, rettangolo, ellisse, evidenziatore o testo in otto colori, quindi copia (⌘C) o salva (⌘S). Cambia l’abbreviazione in Impostazioni → Controlli.
+- **Condividi un link (Pro).** Premi ⌘D per caricare l’istantanea e copiarne il link. Le istantanee caricate sono elencate nella barra dei menu, dove puoi aprirle, copiarne il link o eliminarle.
+</description>
+      <description xml:lang="ja" sparkle:format="markdown">### 新機能
+- **スクリーンショット。** ⌘⇧2 を押す（またはメニューバーの「スクリーンショットを撮る」を選ぶ）とドラッグで範囲を選択でき、あとから移動やサイズ変更もできます。ペン、直線、矢印、四角形、楕円、マーカー、テキストを 8 色で描き込み、コピー（⌘C）または保存（⌘S）できます。ショートカットは「設定」→「操作」で変更できます。
+- **リンクで共有（Pro）。** ⌘D でスクリーンショットをアップロードし、リンクをコピーします。アップロードしたスクリーンショットはメニューバーに一覧表示され、開く、リンクをコピー、削除ができます。
+</description>
+      <description xml:lang="ko" sparkle:format="markdown">### 새로운 기능
+- **스크린샷.** ⌘⇧2를 누르거나 메뉴 막대에서 '스크린샷 찍기'를 선택한 뒤 드래그해 영역을 고르고, 이후 이동하거나 크기를 조절할 수 있습니다. 펜, 선, 화살표, 사각형, 타원, 형광펜, 텍스트를 8가지 색으로 그린 다음 복사(⌘C)하거나 저장(⌘S)하세요. 단축키는 설정 → 제어에서 바꿀 수 있습니다.
+- **링크로 공유(Pro).** ⌘D를 누르면 스크린샷을 업로드하고 링크를 복사합니다. 업로드한 스크린샷은 메뉴 막대에 표시되며, 열기, 링크 복사, 삭제를 할 수 있습니다.
+</description>
+      <description xml:lang="pt" sparkle:format="markdown">### Novidades
+- **Capturas de tela.** Pressione ⌘⇧2 (ou escolha Fazer captura de tela na barra de menus), arraste para selecionar uma área e depois mova ou redimensione. Desenhe com caneta, linha, seta, retângulo, elipse, marca-texto ou texto em oito cores e copie (⌘C) ou salve (⌘S). Altere o atalho em Configurações → Controles.
+- **Compartilhar um link (Pro).** Pressione ⌘D para enviar a captura e copiar o link. As capturas enviadas aparecem na barra de menus, onde você pode abri-las, copiar o link ou apagá-las.
+</description>
+      <description xml:lang="vi" sparkle:format="markdown">### Mới
+- **Chụp màn hình.** Nhấn ⌘⇧2 (hoặc chọn Chụp màn hình trên menu bar), kéo để chọn vùng, rồi di chuyển hoặc chỉnh kích thước. Vẽ bằng bút, đường thẳng, mũi tên, hình chữ nhật, hình elip, bút đánh dấu hoặc chữ với 8 màu, rồi sao chép (⌘C) hoặc lưu (⌘S). Đổi phím tắt trong Cài đặt → Điều khiển.
+- **Chia sẻ liên kết (Pro).** Nhấn ⌘D để tải ảnh lên và sao chép liên kết. Ảnh đã tải lên được liệt kê trên menu bar, nơi bạn có thể mở, sao chép liên kết hoặc xoá.
+</description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown">### 新功能
+- **截图。** 按 ⌘⇧2（或在菜单栏中选择“截屏”），拖动选择区域，之后还可以移动或调整大小。可用画笔、直线、箭头、矩形、椭圆、荧光笔或文字以 8 种颜色标注，然后拷贝（⌘C）或存储（⌘S）。快捷键可在“设置”→“控制”中更改。
+- **分享链接（Pro）。** 按 ⌘D 上传截图并拷贝链接。已上传的截图会列在菜单栏中，可在此打开、拷贝链接或删除。
+</description>
+      <enclosure url="https://github.com/saltabo/saltabo.github.io/releases/download/v1.4.1/Saltabo.zip" length="5160108" type="application/octet-stream" sparkle:edSignature="JhVtKIz9edzOTJqacN130VnLZ7DqoKoQu1sptjth60Dym/6mtEZajri+baCpHBOCXfAAcMuHkLKWOB0mXHoBCQ==" />
+      <sparkle:criticalUpdate sparkle:version="135" />
+    </item>
+    <item>
       <title>1.4.0</title>
       <pubDate>Mon, 16 Nov 2026 04:36:27 +0000</pubDate>
       <sparkle:version>141</sparkle:version>
