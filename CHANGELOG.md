@@ -3,6 +3,16 @@
 All notable changes to [Saltabo](https://saltabo.app), newest first.
 Downloads: https://github.com/saltabo/saltabo/releases
 
+## [1.4.3] - 2026-12-21
+
+### Improved
+- **Uploaded screenshots are easier to reach.** Click one in the menu to copy its link, or hold Option to open it in your browser. The Screenshots tab in Settings lists all your uploads, with copy, open and delete.
+- **Fresher thumbnails.** Dock previews and the switcher show the last image right away, then update it a moment later.
+
+### Fixes
+- The Saltabo menu no longer lags behind the pointer when Dock previews are on.
+- Hovering the Dock icon of an app with no open windows no longer uses extra CPU.
+
 ## [1.4.2] - 2026-12-20
 
 ### Improved

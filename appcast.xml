@@ -6,6 +6,95 @@
     <description>Latest releases for Saltabo</description>
     <language>en</language>
     <item>
+      <title>1.4.3</title>
+      <pubDate>Mon, 21 Dec 2026 10:50:51 +0000</pubDate>
+      <sparkle:version>144</sparkle:version>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown" xml:lang="en">### Improved
+- **Uploaded screenshots are easier to reach.** Click one in the menu to copy its link, or hold Option to open it in your browser. The Screenshots tab in Settings lists all your uploads, with copy, open and delete.
+- **Fresher thumbnails.** Dock previews and the switcher show the last image right away, then update it a moment later.
+
+### Fixes
+- The Saltabo menu no longer lags behind the pointer when Dock previews are on.
+- Hovering the Dock icon of an app with no open windows no longer uses extra CPU.
+</description>
+      <description xml:lang="de" sparkle:format="markdown">### Verbessert
+- **Hochgeladene Bildschirmfotos sind leichter erreichbar.** Klicke im Menü auf eines, um seinen Link zu kopieren, oder halte die Wahltaste gedrückt, um es im Browser zu öffnen. Der Tab Bildschirmfotos in den Einstellungen listet alle Uploads mit Kopieren, Öffnen und Löschen.
+- **Aktuellere Vorschaubilder.** Dock-Vorschauen und der Umschalter zeigen sofort das letzte Bild und aktualisieren es einen Moment später.
+
+### Fehlerbehebungen
+- Das Saltabo-Menü hinkt dem Mauszeiger nicht mehr hinterher, wenn Dock-Vorschauen aktiv sind.
+- Das Zeigen auf das Dock-Symbol einer App ohne offene Fenster verbraucht keine zusätzliche CPU mehr.
+</description>
+      <description xml:lang="es" sparkle:format="markdown">### Mejoras
+- **Las capturas subidas son más fáciles de usar.** Haz clic en una en el menú para copiar su enlace, o mantén pulsada Opción para abrirla en el navegador. La pestaña Capturas de pantalla de los ajustes muestra todas tus subidas, con copiar, abrir y eliminar.
+- **Miniaturas más actuales.** Las vistas previas del Dock y el selector muestran al instante la última imagen y la actualizan un momento después.
+
+### Correcciones
+- El menú de Saltabo ya no se queda atrás del puntero cuando las vistas previas del Dock están activadas.
+- Pasar el puntero sobre el icono del Dock de una app sin ventanas abiertas ya no consume CPU de más.
+</description>
+      <description xml:lang="fr" sparkle:format="markdown">### Améliorations
+- **Les captures envoyées sont plus faciles d’accès.** Cliquez sur une capture dans le menu pour copier son lien, ou maintenez Option pour l’ouvrir dans votre navigateur. L’onglet Captures d’écran des réglages liste tous vos envois, avec copie, ouverture et suppression.
+- **Des miniatures plus récentes.** Les aperçus du Dock et le sélecteur affichent aussitôt la dernière image, puis la mettent à jour un instant plus tard.
+
+### Corrections
+- Le menu Saltabo ne traîne plus derrière le pointeur quand les aperçus du Dock sont activés.
+- Survoler dans le Dock l’icône d’une app sans fenêtre ouverte ne consomme plus de processeur inutilement.
+</description>
+      <description xml:lang="it" sparkle:format="markdown">### Miglioramenti
+- **Le istantanee caricate sono più comode.** Fai clic su una nel menu per copiarne il link, oppure tieni premuto Opzione per aprirla nel browser. Il pannello Istantanee delle impostazioni elenca tutti i caricamenti, con copia, apertura ed eliminazione.
+- **Miniature più aggiornate.** Le anteprime del Dock e il selettore mostrano subito l’ultima immagine e la aggiornano un attimo dopo.
+
+### Correzioni
+- Il menu di Saltabo non resta più indietro rispetto al puntatore quando le anteprime del Dock sono attive.
+- Passare il puntatore sull’icona nel Dock di un’app senza finestre aperte non consuma più CPU in eccesso.
+</description>
+      <description xml:lang="ja" sparkle:format="markdown">### 改善点
+- **アップロードしたスクリーンショットを使いやすくしました。** メニューで項目をクリックするとリンクをコピー、Option キーを押しながらだとブラウザで開きます。設定のスクリーンショットタブにすべてのアップロードが一覧表示され、コピー、表示、削除ができます。
+- **サムネイルがより新しくなりました。** Dock プレビューとスイッチャーは直前の画像をすぐに表示し、少し後に最新の画像に更新します。
+
+### 修正
+- Dock プレビューがオンのとき、Saltabo メニューのハイライトがポインタに遅れて付いてくる問題を修正しました。
+- 開いているウインドウがないアプリの Dock アイコンにポインタを置いたときに、余分な CPU を使わなくなりました。
+</description>
+      <description xml:lang="ko" sparkle:format="markdown">### 개선 사항
+- **업로드한 스크린샷을 더 쉽게 사용할 수 있습니다.** 메뉴에서 항목을 클릭하면 링크가 복사되고, Option 키를 누른 채 클릭하면 브라우저에서 열립니다. 설정의 스크린샷 탭에서 모든 업로드를 보고 복사, 열기, 삭제할 수 있습니다.
+- **더 최신의 썸네일.** Dock 미리보기와 전환기가 마지막 이미지를 바로 보여 주고 잠시 후 새 이미지로 업데이트합니다.
+
+### 수정 사항
+- Dock 미리보기를 켰을 때 Saltabo 메뉴의 강조 표시가 포인터를 늦게 따라가던 문제를 수정했습니다.
+- 열린 윈도우가 없는 앱의 Dock 아이콘 위에 포인터를 올려도 더 이상 CPU를 추가로 사용하지 않습니다.
+</description>
+      <description xml:lang="pt" sparkle:format="markdown">### Melhorias
+- **Capturas enviadas ficaram mais fáceis de usar.** Clique em uma no menu para copiar o link ou mantenha Option pressionada para abri-la no navegador. A aba Capturas de tela das configurações lista todos os envios, com copiar, abrir e apagar.
+- **Miniaturas mais atuais.** As pré-visualizações do Dock e o alternador mostram na hora a última imagem e a atualizam logo depois.
+
+### Correções
+- O menu do Saltabo não fica mais atrás do ponteiro quando as pré-visualizações do Dock estão ativadas.
+- Passar o ponteiro sobre o ícone no Dock de um app sem janelas abertas não usa mais CPU extra.
+</description>
+      <description xml:lang="vi" sparkle:format="markdown">### Cải thiện
+- **Ảnh chụp đã tải lên dễ dùng hơn.** Bấm vào ảnh trong menu để sao chép liên kết, hoặc giữ Option để mở trong trình duyệt. Tab Chụp màn hình trong Cài đặt liệt kê mọi ảnh đã tải lên, có sao chép, mở và xoá.
+- **Thumbnail mới hơn.** Xem trước trên Dock và switcher hiện ngay ảnh gần nhất, rồi cập nhật ảnh mới ngay sau đó.
+
+### Sửa lỗi
+- Menu Saltabo không còn chạy chậm theo con trỏ khi bật Xem trước trên Dock.
+- Rê chuột lên icon Dock của ứng dụng không có cửa sổ không còn tốn thêm CPU.
+</description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown">### 改进
+- **已上传的截图更易使用。** 在菜单中点按一张即可拷贝其链接，按住 Option 键则在浏览器中打开。“设置”的“截图”标签页列出所有上传，可拷贝、打开和删除。
+- **缩略图更新更及时。** 程序坞预览和切换器会立即显示上一张图像，稍后再更新为最新图像。
+
+### 修复
+- 开启程序坞预览时，Saltabo 菜单的高亮不再滞后于指针。
+- 指针停在没有打开窗口的应用的程序坞图标上时，不再额外占用 CPU。
+</description>
+      <enclosure url="https://github.com/saltabo/saltabo.github.io/releases/download/v1.4.3/Saltabo.zip" length="5191610" type="application/octet-stream" sparkle:edSignature="5PMdg5eZLPkqDpVaWhncx4s6TlLTS8Vm79s01jDFIOmraAYNOrXRFYFw4BWVGDpS2HqC/3abcEszwqly06egBQ==" />
+      <sparkle:criticalUpdate sparkle:version="135" />
+    </item>
+    <item>
       <title>1.4.2</title>
       <pubDate>Sun, 20 Dec 2026 09:34:44 +0000</pubDate>
       <sparkle:version>143</sparkle:version>
