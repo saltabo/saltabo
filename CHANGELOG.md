@@ -3,6 +3,11 @@
 All notable changes to [Saltabo](https://saltabo.app), newest first.
 Downloads: https://github.com/saltabo/saltabo/releases
 
+## [1.4.5] - 2026-12-22
+
+### Improved
+- **Acknowledgements in About Saltabo.** The About window now credits Sparkle, the open-source framework that keeps Saltabo up to date, with its license.
+
 ## [1.4.4] - 2026-12-22
 
 ### Improved

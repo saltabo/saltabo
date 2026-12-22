@@ -6,6 +6,45 @@
     <description>Latest releases for Saltabo</description>
     <language>en</language>
     <item>
+      <title>1.4.5</title>
+      <pubDate>Tue, 22 Dec 2026 09:37:02 +0000</pubDate>
+      <sparkle:version>146</sparkle:version>
+      <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown" xml:lang="en">### Improved
+- **Acknowledgements in About Saltabo.** The About window now credits Sparkle, the open-source framework that keeps Saltabo up to date, with its license.
+</description>
+      <description xml:lang="de" sparkle:format="markdown">### Verbessert
+- **Danksagungen in „Über Saltabo“.** Das Info-Fenster nennt jetzt Sparkle, das Open-Source-Framework, das Saltabo aktuell hält, samt seiner Lizenz.
+</description>
+      <description xml:lang="es" sparkle:format="markdown">### Mejoras
+- **Agradecimientos en Acerca de Saltabo.** La ventana Acerca de ahora reconoce a Sparkle, el framework de código abierto que mantiene Saltabo actualizado, junto con su licencia.
+</description>
+      <description xml:lang="fr" sparkle:format="markdown">### Améliorations
+- **Remerciements dans À propos de Saltabo.** La fenêtre À propos mentionne désormais Sparkle, le framework open source qui maintient Saltabo à jour, avec sa licence.
+</description>
+      <description xml:lang="it" sparkle:format="markdown">### Miglioramenti
+- **Riconoscimenti in Informazioni su Saltabo.** La finestra Informazioni ora cita Sparkle, il framework open source che mantiene Saltabo aggiornato, insieme alla sua licenza.
+</description>
+      <description xml:lang="ja" sparkle:format="markdown">### 改善点
+- **「Saltabo について」に謝辞を追加しました。** Saltabo を最新の状態に保つオープンソースのフレームワーク Sparkle を、そのライセンスとともに表示します。
+</description>
+      <description xml:lang="ko" sparkle:format="markdown">### 개선 사항
+- **Saltabo 정보에 감사의 글 추가.** 정보 윈도우에서 Saltabo를 최신 상태로 유지해 주는 오픈 소스 프레임워크 Sparkle과 그 라이선스를 확인할 수 있습니다.
+</description>
+      <description xml:lang="pt" sparkle:format="markdown">### Melhorias
+- **Agradecimentos em Sobre o Saltabo.** A janela Sobre agora dá crédito ao Sparkle, o framework de código aberto que mantém o Saltabo atualizado, com a sua licença.
+</description>
+      <description xml:lang="vi" sparkle:format="markdown">### Cải thiện
+- **Ghi công trong Giới thiệu Saltabo.** Cửa sổ Giới thiệu giờ ghi công Sparkle, framework mã nguồn mở giúp Saltabo luôn được cập nhật, kèm giấy phép của nó.
+</description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown">### 改进
+- **“关于 Saltabo”中加入致谢。** 关于窗口现在列出让 Saltabo 保持最新的开源框架 Sparkle 及其许可证。
+</description>
+      <enclosure url="https://github.com/saltabo/saltabo.github.io/releases/download/v1.4.5/Saltabo.zip" length="5194826" type="application/octet-stream" sparkle:edSignature="g+vgfG+jVhSItLZPyYGV6Ai713nCwOGwZpp0MNrbGy6ei1miMNFzBo5viNzMwbfwLCA+ERUtt75ls1k8+IEdBQ==" />
+      <sparkle:criticalUpdate sparkle:version="135" />
+    </item>
+    <item>
       <title>1.4.4</title>
       <pubDate>Tue, 22 Dec 2026 02:22:20 +0000</pubDate>
       <sparkle:version>145</sparkle:version>
