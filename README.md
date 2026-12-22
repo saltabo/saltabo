@@ -82,4 +82,4 @@ Saltabo is built with that in mind.
 
 ## 📄 License
 
-[MIT](LICENSE)
+Proprietary. All rights reserved. See [LICENSE](LICENSE).
