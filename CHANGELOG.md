@@ -3,6 +3,14 @@
 All notable changes to [Saltabo](https://saltabo.app), newest first.
 Downloads: https://github.com/saltabo/saltabo/releases
 
+## [1.4.4] - 2026-12-22
+
+### Improved
+- **Click an uploaded screenshot in the menu to open it in your browser.** Hold Option to copy its link instead.
+
+### Fixes
+- The screenshot shortcut now works while the Saltabo menu is open.
+
 ## [1.4.3] - 2026-12-21
 
 ### Improved
