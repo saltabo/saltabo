@@ -3,6 +3,11 @@
 All notable changes to [Saltabo](https://saltabo.app), newest first.
 Downloads: https://github.com/saltabo/saltabo/releases
 
+## [1.4.6] - 2026-12-30
+
+### Fixes
+- The screenshot toolbars are now easy to see over white pages.
+
 ## [1.4.5] - 2026-12-22
 
 ### Improved
